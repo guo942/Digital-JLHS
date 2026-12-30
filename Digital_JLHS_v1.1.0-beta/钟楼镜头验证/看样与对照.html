@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>金陵中学 · 钟楼与操场 | 新街口校区三维试镜</title>
+<style>
+:root{--paper:#eee9dc;--gold:#e7bd7d;--ink:#101b18;--light:#c4cec6;--quiet:#9cafa5;--rule:#34463e;--panel:#182823;--mint:#a6d7c5;--serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;--text:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.8 var(--text);letter-spacing:.015em;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-underline-offset:.32em;text-decoration-color:#846f50}
+a:hover{color:#fff2d2}
+button,input{font:inherit;color:inherit}
+button,a{touch-action:manipulation}
+button{background:transparent;border:1px solid #50655a;border-radius:4px;cursor:pointer;padding:6px 14px;line-height:1.6;font-size:14px}
+button:hover,button:focus-visible{border-color:var(--gold);color:var(--gold)}
+button[aria-pressed=true]{background:var(--gold);color:#14211c;border-color:var(--gold);font-weight:650}
+:focus-visible{outline:3px solid var(--mint);outline-offset:4px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.3;letter-spacing:.045em}
+h1{font-size:clamp(34px,4.3vw,62px)}
+h2{font-size:clamp(28px,3vw,41px)}
+h3{font-size:18px;font-weight:600}
+p{color:var(--light);font-size:15px}
+strong,b{color:var(--paper)}
+small,.small{color:var(--quiet);font-size:13px;line-height:1.8}
+img,video{display:block;width:100%;height:auto}
+.wrap{width:min(1240px,91%);margin-inline:auto}
+.flex,.mast,.actions,.tabs,.heading,.credit{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.mast,.heading,.credit{justify-content:space-between}
+.mast{min-height:82px;border-bottom:1px solid var(--rule);padding:16px 0}
+.brand{display:flex;align-items:center;gap:14px;color:var(--paper);font:600 18px/1.3 var(--serif);text-decoration:none;letter-spacing:.12em}
+.brand svg{width:34px;height:42px;color:var(--gold)}
+.brand span{display:block}
+.brand small{display:block;font:11px/1.6 var(--text);letter-spacing:.2em;margin-top:4px}
+nav{display:flex;align-items:center;gap:clamp(18px,2.7vw,44px)}
+nav a{color:var(--light);text-decoration:none;font-size:14px}
+section{padding:68px 0;border-bottom:1px solid var(--rule)}
+.kicker,.num,.numbers,output,input,.stamp{font-family:"Cascadia Mono",Consolas,var(--text);font-variant-numeric:tabular-nums}
+.kicker{color:var(--gold);letter-spacing:.13em;font-size:12px;line-height:1.55;margin-bottom:13px;display:flex;align-items:center;gap:13px}
+.kicker:before{content:"";width:30px;height:1px;background:var(--gold)}
+.heading{align-items:flex-end;margin-bottom:27px}
+.heading p{max-width:500px}
+#film{padding-top:42px}
+.intro{max-width:420px}
+.movie{display:grid;grid-template-columns:minmax(0,3fr) minmax(248px,1fr);gap:clamp(22px,3vw,42px);align-items:center}
+.screen{position:relative;background:#060c09;border-radius:5px;overflow:hidden;box-shadow:0 15px 46px #0308053d}
+video{aspect-ratio:16/9;background:#050907;object-fit:contain}
+.credit{font-size:13px;color:var(--quiet);padding-top:12px}
+.stamp{font-size:12px;letter-spacing:.07em;color:var(--quiet)}
+.chapters{display:grid;gap:17px;align-content:center}
+.shot{display:grid;gap:5px;width:100%;color:var(--paper);text-align:left;padding:0 0 16px;border-radius:0;border:0;border-bottom:1px solid var(--rule)}
+.shot .num{font-size:13px;color:var(--gold);display:flex;justify-content:space-between;align-items:center;letter-spacing:.07em}
+.shot strong{font:600 24px/1.48 var(--serif);letter-spacing:.035em}
+.shot .desc{font-size:14px;color:var(--light)}
+.shot .jump{font-size:12px;letter-spacing:.02em;color:var(--quiet)}
+.shot:hover strong,.shot:focus-visible strong,.shot[aria-current=true] .jump{color:var(--gold)}
+.primary{color:var(--ink);display:inline-block;font-size:14px;font-weight:650;text-decoration:none;padding:7px 16px;background:var(--gold);border:1px solid var(--gold);border-radius:4px}
+.primary:hover{background:#fae1aa;color:#0e1c16}
+.actions{gap:13px 20px;font-size:14px}
+.duo{display:grid;grid-template-columns:minmax(0,2.12fr) minmax(260px,1fr);gap:clamp(24px,4.1vw,64px);align-items:center}
+.side{display:grid;gap:19px}
+.compare{position:relative;width:100%;aspect-ratio:1200/850;overflow:hidden;border-radius:4px;background:#172621;--split:50%;isolation:isolate;user-select:none}
+.compare img{position:absolute;inset:0;height:100%;object-fit:cover;pointer-events:none}
+.compare .real{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.rule{position:absolute;top:0;left:var(--split);width:2px;height:100%;background:#fef9ee;box-shadow:0 0 3px #15261b;transform:translateX(-1px);pointer-events:none}
+.rule:after{content:"‹  ›";white-space:pre;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);width:46px;height:46px;background:#12241de6;color:#fff;border:2px solid var(--paper);border-radius:50%;display:grid;place-content:center;font:24px/1.3 var(--text)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.compare:focus-within{outline:3px solid var(--gold);outline-offset:5px}
+.badge{background:#0c1d18d9;backdrop-filter:blur(5px);position:absolute;top:16px;padding:3px 12px;border-radius:3px;pointer-events:none;font-size:13px;color:white}
+.badge.left{left:16px}.badge.right{right:16px}
+.compare[data-edge=left] .left,.compare[data-edge=right] .right,.compare[data-edge] .rule{visibility:hidden}
+.tabs{gap:7px}
+.observations{margin:0;padding:0;list-style:none;display:grid;gap:15px}
+.observations li{border-top:1px solid var(--rule);padding-top:12px;font-size:14px;color:var(--light)}
+.observations b{display:block;margin-bottom:3px;font-size:15px}
+.meter{position:relative;aspect-ratio:16/9;background:#0b1511;overflow:hidden;border-radius:4px}
+.meter img,.meter svg{position:absolute;width:100%;height:100%;inset:0}
+.meter svg{pointer-events:none}
+.meter .bg{stroke:#09231c;stroke-opacity:.72;stroke-width:11;fill:none}
+[hidden]{display:none!important}
+.measure{display:flex;align-items:center;gap:16px;padding:15px 0 0}
+.measure output{color:var(--gold);font-size:16px;min-width:5.1em;text-align:right}
+.measure input{flex:1;min-width:40px;accent-color:var(--gold);cursor:pointer}
+.big{line-height:1.2;font-weight:400;color:var(--gold);font-size:clamp(31px,3vw,44px);letter-spacing:-.02em}
+.legend{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--rule);padding-block:13px;gap:12px}
+dt{font-size:12px;color:var(--quiet);margin-bottom:3px}
+dd{font-size:16px;color:var(--paper)}
+.cost{display:grid;grid-template-columns:1.35fr 1fr;gap:44px;background:var(--panel);padding:clamp(22px,3.3vw,45px);border-radius:5px;border:1px solid var(--rule)}
+.controls{display:grid;gap:22px;align-content:center}
+.inputs{display:flex;gap:21px;flex-wrap:wrap}
+.inputs label{flex:1;min-width:130px;font-size:14px;color:var(--light)}
+input[type=number]{color:var(--paper);background:#101e19;border:1px solid #496258;border-radius:3px;margin-top:6px;padding:5px 12px;width:100%;font-size:20px}
+.result{padding-left:38px;border-left:1px solid #40544b;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.result output{color:var(--gold);font-size:clamp(26px,2.8vw,39px);line-height:1.3}
+.label{font-size:13px;color:var(--quiet);margin-bottom:7px}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}
+.links h3{margin-bottom:10px}
+.links p{font-size:14px}
+.links .actions{margin-top:15px}
+footer{padding:32px 0 44px}
+footer p{font-size:13px;color:var(--quiet)}
+@media(max-width:950px){
+.movie,.duo{grid-template-columns:1fr}.chapters{grid-template-columns:1fr 1fr;gap:15px 28px}.chapters .actions{grid-column:1/-1}
+.side{gap:16px}.observations{grid-template-columns:1fr 1fr;gap:25px}.heading p{max-width:660px}
+.cost{grid-template-columns:1fr;gap:22px}.result{padding-left:0;padding-top:20px;border-left:none;border-top:1px solid var(--rule)}
+.links{grid-template-columns:1fr 1fr}.links article:last-child{grid-column:1/-1}
+.legend{grid-template-columns:repeat(4,1fr)}section{padding:45px 0}
+}
+@media(max-width:620px){
+body{font-size:15px}.wrap{width:90%}.mast{gap:15px;padding-top:19px;justify-content:start}
+nav{justify-content:space-between;width:100%;gap:4px}nav a{font-size:13px}
+#film{padding-top:30px}.heading{margin-bottom:19px}.heading p{font-size:14px}
+h1{font-size:clamp(26px,7.8vw,35px)}.kicker{font-size:11px;letter-spacing:.08em}
+.chapters{gap:13px 18px}.shot{align-content:start;gap:5px}.shot .jump{display:none}.shot strong{font-size:19px}.shot .desc{font-size:13px}.shot .num{font-size:12px}
+.credit{gap:2px 12px;font-size:12px}.stamp{letter-spacing:0;font-size:11px}.observations,.links{grid-template-columns:1fr;gap:14px}.links article+article{padding-top:15px;border-top:1px solid var(--rule)}
+button{padding:6px 11px;font-size:13px}.tabs{gap:6px}
+.measure{gap:9px}.measure output{min-width:4.5em;font-size:14px}.measure button{padding:5px 8px}
+.legend{grid-template-columns:1fr 1fr}.inputs{gap:13px}.inputs label{min-width:100px}
+.cost{padding:18px}.badge{top:9px;padding:2px 8px;font-size:11px}.badge.left{left:9px}.badge.right{right:9px}.rule:after{width:34px;height:34px;font-size:17px}
+section{padding:36px 0}.actions{gap:10px 15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header class="wrap mast">
+<a class="brand" href="#top" aria-label="金陵中学新街口校区，返回顶部">
+<svg viewBox="0 0 38 46" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 2v5M2 14l17-7 17 7H2Zm4 0v25h26V14M3 39h32M2 43h34M10 35V22q9-10 18 0v13M19 17v4"/><path d="M13.5 30c2-1.7 1-4.9 2.4-7a4.3 4.3 0 0 1 6.2 0c1.4 2.1.4 5.3 2.4 7l1 1h-13zM18 33h2"/></svg>
+<span>金陵中学<small>南京 · 新街口校区</small></span></a>
+<nav aria-label="查看章节"><a href="#film">试镜</a><a href="#match">实拍对照</a><a href="#field">320 米操场</a><a href="#cost">估算耗时</a><a href="#files">工程</a></nav>
+</header>
+<main class="wrap">
+<section id="film">
+<div class="heading"><div><div class="kicker">01 &nbsp; / &nbsp; 中山路 169 号 &nbsp; · &nbsp; 三维试镜</div><h1>从操场望向钟楼</h1></div>
+<p class="intro">晚秋的阳光落在铜钟和灰砖上。镜头退到跑道边，汇文书院钟楼的南立面在梧桐之间展开。</p></div>
+<div class="movie">
+<figure><div class="screen"><video id="player" aria-label="汇文书院钟楼八秒三维试镜，无声" preload="metadata" controls playsinline poster="对照片/镜头二.jpg" src="金陵中学_汇文书院钟楼_秋日试镜.mp4">请使用支持 H.264 的浏览器播放。</video></div>
+<figcaption class="credit"><span class="stamp">00:08 &nbsp; / &nbsp; 1920 × 1080 &nbsp; / &nbsp; 24 FPS &nbsp; / &nbsp; 无声</span><a href="金陵中学_汇文书院钟楼_秋日试镜.mp4">单独打开 MP4 ↗</a></figcaption>
+<p id="playError" class="small" hidden>此窗口无法内嵌播放，请点击上方 MP4 链接或用本机播放器打开。</p></figure>
+<div class="chapters">
+<button class="shot" data-seek="0" aria-current="true" aria-label="播放第一镜，铜钟横移"><span class="num">00:00 — 00:03 <span class="jump">从此播放 ▷</span></span><strong>钟室内的铜钟</strong><span class="desc">沿钟室横移，观察拱券厚度、钟架遮挡和铜钟上的反光。</span></button>
+<button class="shot" data-seek="3" aria-label="播放第二镜，退到操场"><span class="num">00:03 — 00:08 <span class="jump">从此播放 ▷</span></span><strong>退向操场</strong><span class="desc">后退抬升，让老虎窗、门廊、台阶和两侧树木依次进入画面。</span></button>
+<div class="actions"><a class="primary" href="钟楼南立面_4K.png">查看 4K 静帧 ↗</a><a href="金陵中学_汇文书院钟楼_秋日试镜.blend" download>试镜工程 ↓</a></div>
+</div></div>
+</section>
+<section id="match">
+<div class="heading"><div><div class="kicker">02 &nbsp; / &nbsp; 汇文书院钟楼</div><h2>从同一个方向看南立面</h2></div><p>左右拖动分界线，先对塔顶和台阶，再看窗户与檐口。两图经过裁切，季节、镜头和拍摄位置有差异。</p></div>
+<div class="duo">
+<figure><div class="compare" id="comparison">
+<img src="对照片/试镜.jpg" alt="三维试镜。灰砖塔身和秋日树影" draggable="false"><img class="real" src="对照片/实拍.jpg" alt="实拍。钟楼正立面与梧桐" draggable="false">
+<span class="badge left">实拍</span><span class="badge right">三维试镜</span><span class="rule" aria-hidden="true"></span>
+<input id="split" type="range" min="0" max="100" value="50" aria-label="实拍所占比例" aria-valuetext="实拍 50%">
+</div>
+<figcaption class="credit"><div class="tabs"><button data-pct="100" aria-pressed="false">全实拍</button><button data-pct="50" aria-pressed="true">左右对照</button><button data-pct="0" aria-pressed="false">全试镜</button></div><output id="share" for="split">实拍 50%</output></figcaption></figure>
+<aside class="side"><h3>校对时看这三处</h3>
+<ul class="observations"><li><b>钟室</b>这座楼的拱洞中悬着铜钟。带圆钟面的转角塔属于汇贤楼。</li><li><b>屋面与窗格</b>检查两侧老虎窗到塔身的间距，以及红砖线脚与拱窗的弧度。</li><li><b>还需现场确认</b>门洞宽度、台阶总高、塔楼进深和背面。树冠与远景按晚秋构图安排。</li></ul>
+<div class="actions"><a href="对照片/实拍.jpg">实拍裁片 ↗</a><a href="对照片/试镜.jpg">试镜裁片 ↗</a><a href="钟楼与操场_校对图.jpg">整页校对图 ↗</a></div>
+<p class="small">实拍来自项目提供的照片。本段视频全部由三维场景渲染。</p></aside>
+</div>
+</section>
+<section id="field">
+<div class="heading"><div><div class="kicker">03 &nbsp; / &nbsp; 校园总图 &nbsp; · &nbsp; V1.1</div><h2>跑道一圈，320 米</h2></div><p>这是独立的校园总图。黄色线沿第一道测量线绘制，拖动滑块可查看累计距离。俯视图已按跑道长轴转正。</p></div>
+<div class="duo">
+<figure>
+<div class="meter">
+<img id="fieldPhoto" src="../操场320米校准/跑道俯视.png" alt="操场正投影。中间为足球场，弯道内各有一片篮球场。">
+<svg id="guide" viewBox="0 0 1920 1080" role="img" aria-label="根据 Blender 相机投影的第一道测量线。直道各 91 米，两侧半圆各 69 米">
+<defs><path id="loop" d="M1452.169 302.424 H467.831 A237.576 237.576 0 0 0 467.831 777.576 H1452.169 A237.576 237.576 0 0 0 1452.169 302.424 Z"/></defs>
+<use href="#loop" class="bg"/>
+<use href="#loop" fill="none" stroke="#ffe390" stroke-width="6" />
+<path d="M1452.169 302.424 H467.831 A237.576 237.576 0 0 0 467.831 777.576 H1452.169 A237.576 237.576 0 0 0 1452.169 302.424 Z" id="traveled" pathLength="320" stroke-dasharray="0 320" fill="none" stroke="#61f6e5" stroke-width="8"/>
+<g fill="#fff0bb" stroke="#0a2820" stroke-width="4">
+<circle cx="1452.169" cy="302.424" r="10"/><circle cx="467.831" cy="302.424" r="10"/><circle cx="467.831" cy="777.576" r="10"/><circle cx="1452.169" cy="777.576" r="10"/></g>
+<g fill="#12251f" fill-opacity=".94" stroke="#a9bbad" stroke-width="1">
+<rect x="797" y="220" width="326" height="64" rx="9"/><rect x="797" y="796" width="326" height="64" rx="9"/><rect x="110" y="507" width="190" height="65" rx="9"/><rect x="1620" y="507" width="190" height="65" rx="9"/></g>
+<g fill="#fff0ce" font-size="36" font-family="Microsoft YaHei, sans-serif" text-anchor="middle"><text x="960" y="265">直道 91 m</text><text x="960" y="841">直道 91 m</text><text x="205" y="553">弯道 69 m</text><text x="1715" y="553">弯道 69 m</text></g>
+<circle id="runner" cx="1452.169" cy="302.424" r="16" fill="#62f9e7" stroke="#0d3228" stroke-width="6"/>
+</svg></div>
+<div class="measure" id="measure">
+<button id="lap">走一圈</button><input id="distance" type="range" min="0" max="320" value="0" step="1" aria-label="沿跑道的累计距离（米）"><output id="meters" for="distance">0 m</output>
+</div>
+<figcaption class="credit"><div class="tabs"><button data-view="guide" aria-pressed="true">校验线</button><button data-view="plan" aria-pressed="false">俯视原图</button><button data-view="aerial" aria-pressed="false">鸟瞰钟楼</button></div><a id="fieldFull" href="../操场320米校准/跑道俯视.png">打开渲染图 ↗</a></figcaption>
+</figure>
+<aside class="side"><div><div class="label">重开工程后，沿闭环逐边累加</div><div class="big numbers">319.99995 m</div></div>
+<p>项目方确认一圈 320 米。模型中的 2,050 条边首尾相连。小数反映计算精度，现场尺寸仍需复测。</p>
+<dl class="legend"><div><dt>直道暂取</dt><dd>2 × 91 m</dd></div><div><dt>弯道测量半径</dt><dd>约 21.963 m</dd></div><div><dt>分道暂定</dt><dd>6 × 1.22 m</dd></div><div><dt>测量线距内沿</dt><dd>暂取 0.20 m</dd></div></dl>
+<p class="small">下一步优先确认两侧直道内沿间距和弯直切点。上图中，示意起点和区段长度按本版模型设置。周边楼群仍为简化体块。</p>
+<div class="actions"><a class="primary" href="../操场320米校准/金陵中学_新街口校区_v1.1_跑道320米.blend" download>校园总图 ↓</a><a href="../操场320米校准/校准说明.md">校准说明</a><a href="../操场320米校准/复核结果.json">复核记录</a></div></aside>
+</div>
+</section>
+<section id="cost">
+<div class="heading"><div><div class="kicker">04 &nbsp; / &nbsp; 本机渲染实测</div><h2>这条片子要渲多久？</h2></div><p>把本机实测的单帧耗时换算成整段时间。固定每秒 24 帧，默认展示与参考片相同时长、相同分辨率的一次预估。</p></div>
+<div class="cost">
+<div class="controls">
+<div><div class="label">选择片长</div><div class="tabs">
+<button data-secs="8" aria-pressed="false">8 秒试镜</button><button data-secs="60" aria-pressed="false">60 秒初剪</button><button data-secs="92.5" aria-pressed="true">92.5 秒参考片</button></div></div>
+<div><div class="label">选择本机测试，或直接修改下面的数值</div><div class="tabs">
+<button data-bench="0" aria-pressed="false">EEVEE 1080p</button><button data-bench="1" aria-pressed="true">EEVEE 4K</button><button data-bench="2" aria-pressed="false">Cycles 4K · CPU</button></div></div>
+<div class="inputs"><label for="duration">时长（秒）<input id="duration" type="number" value="92.5" min="0.01" max="86400" step="any" inputmode="decimal"></label><label for="rate">每帧耗时（秒）<input id="rate" type="number" value="9.71" min="0.001" max="86400" step="any" inputmode="decimal"></label></div>
+</div>
+<div class="result" role="status" aria-live="polite"><div class="small" id="math">2,220 帧 × 9.71 秒 / 帧</div>
+<output id="total" for="duration rate">约 5 小时 59 分</output>
+<p id="method">取第 71 至 74 帧，跨两个钟楼镜头。4K、18 采样，共 38.84 秒。</p>
+<p class="small">只计连续出图，未计建模、灯光、合成和返工。全校鸟瞰的几何和显存需求不同，请分镜重测。测试机为 Core Ultra 7 155H、32 GB 内存、Intel Arc 集显。</p>
+</div></div>
+</section>
+<section id="files">
+<div class="heading"><div><div class="kicker">05 &nbsp; / &nbsp; 制作资料</div><h2>继续复原校园</h2></div></div>
+<div class="links">
+<article><h3>镜头设计</h3><p>从铜钟和跑道开始，经过汇贤楼、紫藤长廊、图书馆和校门，最终抬升到全景。附 60 秒分镜和补拍清单。</p><div class="actions"><a href="从钟楼到全校_制作路线.md">制作路线 ↗</a><a href="https://www.bilibili.com/video/BV1hbCQz4EHK/" target="_blank" rel="noopener noreferrer">B 站参考片 ↗</a></div></article>
+<article><h3>Blender 与 MCP</h3><p>已临时接通本机并只读核验原工程。连接现已关闭，未写入常驻配置。试镜和总图用 Blender 后台脚本生成。</p><div class="actions"><a href="Blender与MCP_本机操作.md">本机操作 ↗</a><a href="Codex_MCP_配置示例.toml" download>配置示例 ↓</a><a href="MCP_实测摘要.json">记录</a></div></article>
+<article><h3>两个工程怎么用</h3><p>独立试镜包含两组动画相机和一段直道。总图包含完整的 320 米跑道与钟楼副本，用于核对空间、安排下一镜。两者独立保存。</p><div class="actions"><a href="金陵中学_汇文书院钟楼_秋日试镜.blend" download>钟楼试镜 ↓</a><a href="../操场320米校准/金陵中学_新街口校区_v1.1_跑道320米.blend" download>校区 v1.1 ↓</a></div></article>
+</div>
+</section>
+</main>
+<footer class="wrap"><div class="credit"><p>项目内部看样 · Blender 5.3.1 &nbsp; / &nbsp; 定位参考 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap 贡献者</a>。实拍及来源资料保留原权利。</p><a href="#top">回到顶部 ↑</a></div></footer>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const list=sel=>Array.from(document.querySelectorAll(sel));
+const mark=(buttons,test)=>buttons.forEach(b=>b.setAttribute("aria-pressed",String(test(b))));
+const video=el('player');
+const chapter=list('[data-seek]');
+chapter.forEach(b=>b.addEventListener("click",async()=>{
+  try{
+    video.currentTime=Number(b.dataset.seek);
+    await video.play();
+    el("playError").hidden=true;
+  }catch(e){if(e.name!=="AbortError")el("playError").hidden=false;}
+}));
+video.addEventListener("error",()=>el("playError").hidden=false);
+video.addEventListener("timeupdate",()=>chapter.forEach((b,i)=>b.setAttribute("aria-current",String(i===Number(video.currentTime>=3)))));
+const cmp=el('comparison'),split=el('split'),pcButtons=list('[data-pct]');
+function compare(){
+  const p=Number(split.value);
+  cmp.style.setProperty('--split',p+'%');
+  if(p===0||p===100)cmp.dataset.edge=p===0?'left':'right';else delete cmp.dataset.edge;
+  el('share').textContent='实拍 '+p+'%';
+  split.setAttribute('aria-valuetext',el('share').textContent);
+  mark(pcButtons,b=>Number(b.dataset.pct)===p);
+}
+split.addEventListener('input',compare);
+pcButtons.forEach(b=>b.addEventListener('click',()=>{split.value=b.dataset.pct;compare()}));
+compare();
+
+const photos=['../操场320米校准/跑道俯视.png','../操场320米校准/操场与钟楼.png'];
+const modes=list('[data-view]'),distance=el('distance'),lap=el('lap'),curve=el('traveled');
+const len=curve.getTotalLength();
+let anim=0;
+function showLap(d){
+  const v=Math.min(320,Math.max(0,d));
+  const pt=curve.getPointAtLength(len*v/320);
+  el('runner').setAttribute('cx',pt.x);
+  el('runner').setAttribute('cy',pt.y);
+  curve.setAttribute('stroke-dasharray',v+' 320');
+  el('meters').textContent=Math.round(v)+' m';
+  distance.value=String(Math.round(v));
+  distance.setAttribute('aria-valuetext',Math.round(v)+' 米');
+}
+function pauseLap(){
+  if(anim)cancelAnimationFrame(anim);
+  anim=0;
+  lap.textContent=Number(distance.value)===320?'再走一圈':Number(distance.value)>0?'继续':'走一圈';
+}
+function runLap(){
+  if(anim){pauseLap();return;}
+  const first=Number(distance.value)===320?0:Number(distance.value);
+  const t0=performance.now();
+  lap.textContent="暂停";
+  function step(t){
+    const current=Math.min(320,first+Math.max(0,t-t0)/31.25);
+    showLap(current);
+    if(current<320)anim=requestAnimationFrame(step);else pauseLap();
+  }
+  anim=requestAnimationFrame(step);
+}
+lap.addEventListener('click',runLap);
+distance.addEventListener('input',()=>{pauseLap();showLap(Number(distance.value))});
+modes.forEach(b=>b.addEventListener('click',()=>{
+  pauseLap();
+  mark(modes,x=>x===b);
+  const guided=b.dataset.view==="guide", aerial=b.dataset.view==="aerial";
+  el('guide').toggleAttribute("hidden",!guided);
+  el('measure').hidden=!guided;
+  el('fieldPhoto').src=photos[Number(aerial)];
+  el('fieldFull').href=photos[Number(aerial)];
+  el('fieldPhoto').alt=aerial?"从操场南侧看向汇文书院钟楼和周围楼群":"运动场俯视图，足球草坪两端各有一片篮球场";
+}));
+showLap(0);
+const times=list('[data-secs]'),bench=list('[data-bench]'),duration=el('duration'),rate=el('rate');
+const points=[
+  [3.6014,'EEVEE 渲染全 192 帧，1080p、18 采样，共 691.47 秒。测试期间部分时间与静帧渲染并行。'],
+  [9.71,'EEVEE 取第 71 至 74 帧，横跨两个钟楼镜头。4K、18 采样，共 38.84 秒。'],
+  [351.73,'Cycles 在 CPU 上仅测了第 151 帧，4K、36 采样，与样片出图有重叠。长片外推误差可能很大。']
+];
+function fmt(x){
+  if(x<1)return '小于 1 秒';
+  let s=Math.round(x),d=Math.floor(s/86400),h=Math.floor(s/3600)%24,m=Math.floor(s/60)%60;
+  return '约 '+[d?d+' 天':'',h?h+' 小时':'',m?m+' 分':'',(!d&&!h&&s%60)?s%60+' 秒':''].filter(Boolean).join(' ');
+}
+function calc(){
+  const t=duration.valueAsNumber,r=rate.valueAsNumber;
+  mark(times,b=>Number(b.dataset.secs)===t);
+  mark(bench,b=>points[Number(b.dataset.bench)][0]===r);
+  if(!duration.validity.valid||!rate.validity.valid||!Number.isFinite(t)||!Number.isFinite(r)||r<=0||t<=0){
+    el('math').textContent='请填写有效时长和每帧耗时';
+    el('total').textContent='—';
+    el('method').textContent='请填写正数。时长至少 0.01 秒，每帧至少 0.001 秒，两者最多均可填 86,400 秒。';return;
+  }
+  const frames=Math.max(1,Math.round(t*24)),time=frames*r;
+  const basis=points.find(item=>r===item[0]);
+  el('math').textContent=frames.toLocaleString('zh-CN')+' 帧 × '+r+' 秒 / 帧';
+  el('total').textContent=fmt(time);
+  el('method').textContent=basis?basis[1]:'使用自定义的单帧耗时。片长按最接近的整帧数计算，最少一帧。';
+}
+times.forEach(b=>b.addEventListener('click',()=>{duration.value=b.dataset.secs;calc()}));
+bench.forEach(b=>b.addEventListener('click',()=>{rate.value=String(points[Number(b.dataset.bench)][0]);calc()}));
+duration.addEventListener('input',calc);rate.addEventListener('input',calc);calc();
+</script>
+</body></html>
