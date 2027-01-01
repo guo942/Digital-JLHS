@@ -23,7 +23,7 @@ b站视频也可直接在release中下载原版mp4文件。
 
 - GitHub：<https://github.com/guo942/Digital-JLHS>
 - 国内直连：<https://365.kdocs.cn/folder/cpuS3bhJnpFZ>
-- Bilibili 视频：（待补充）
+- Bilibili 视频：https://www.bilibili.com/video/BV1g32qzWEiX/?share_source=copy_web&vd_source=d467a7a318488266c81c4a97befb821e
 
 ## 问题上报
 
