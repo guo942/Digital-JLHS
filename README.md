@@ -1,5 +1,4 @@
 # Digital-JLHS
-# Digital-JLHS
 
 > 通过 Blender 在电脑中进行 3D 建模，复原金陵中学新街口校区，希望唤醒你的青春回忆。
 
