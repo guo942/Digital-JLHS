@@ -57,6 +57,8 @@
 
 ## 速览最新进展
 
+下载可直接在release中下载最新版。blend文件请使用blender打开，可用于开发。普通用户下载html文件即可。
+
 <img width="1920" height="1080" alt="09_庭院双池" src="https://github.com/user-attachments/assets/27e1b3a3-29eb-4aad-858d-28a8971f3a8d" />
 <img width="1920" height="1080" alt="A25_梧桐校道" src="https://github.com/user-attachments/assets/fe0ea23e-6f51-44dc-a235-48ba758509ad" />
 <img width="1920" height="1080" alt="C18_双池与背后竹丛" src="https://github.com/user-attachments/assets/9b8247ab-d24b-431f-9153-1c360c2a9ebb" />
