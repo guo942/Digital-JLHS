@@ -57,7 +57,8 @@
 
 ## 速览最新进展
 
-下载可直接在release中下载最新版。blend文件请使用blender打开，可用于开发。普通用户下载html文件即可。
+下载可直接在release中下载最新版。普通用户下载html文件即可。开发者可直接下载blend文件以用于开发。
+b站视频也可直接下载mp4文件
 
 <img width="1920" height="1080" alt="09_庭院双池" src="https://github.com/user-attachments/assets/27e1b3a3-29eb-4aad-858d-28a8971f3a8d" />
 <img width="1920" height="1080" alt="A25_梧桐校道" src="https://github.com/user-attachments/assets/fe0ea23e-6f51-44dc-a235-48ba758509ad" />
